@@ -1,0 +1,21 @@
+# Simple Automation Tool Configuration
+mcp:
+  server_url: "http://localhost:3000"
+  timeout: 30
+  retry_attempts: 3
+
+browser:
+  default_browser: "chrome"
+  headless: false
+  window_size: "1920,1080"
+  page_load_timeout: 30
+
+storage:
+  tests_folder: "tests"
+  reports_folder: "reports"
+  logs_folder: "logs"
+
+reporting:
+  format: "both"  # json, html, both
+  include_screenshots: true
+  include_steps: true
